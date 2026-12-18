@@ -1,0 +1,3 @@
+1. Update HTML CODE
+2. Update CSS Code 
+3. Update JS code According the API URL 
